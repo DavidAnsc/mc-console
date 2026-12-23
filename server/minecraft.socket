@@ -1,0 +1,10 @@
+[Unit]
+Description=Console input for minecraft
+PartOf=minecraft.service
+
+[Socket]
+ListenFIFO=/run/minecraft.stdin
+# The user you connect as over SSH
+SocketUser=pi
+SocketMode=0600
+RemoveOnStop=yes
